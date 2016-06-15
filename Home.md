@@ -12,4 +12,4 @@ Here are some resources related to the RCL.
     * [Intro to RCL](http://www.commontexts.org/wp-content/uploads/2015/11/RCL_Introduction_Web.pdf)
     * [Year A](http://www.commontexts.org/wp-content/uploads/2015/11/RCL_YearA_Web.pdf)
     * [Year B](http://www.commontexts.org/wp-content/uploads/2015/11/RCL_YearB_Web.pdf)
-    * [Year C)(http://www.commontexts.org/wp-content/uploads/2015/11/RCL_YearC_Web.pdf)
+    * [Year C](http://www.commontexts.org/wp-content/uploads/2015/11/RCL_YearC_Web.pdf)
