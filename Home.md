@@ -1,3 +1,5 @@
+# Welcome to Galilee
+
 The Galilee project produces an application that facilitates engagement with the Holy Bible.
 We partner with the [Taylor Center for Scripture Engagement](http://tucse.taylor.edu/).
 
